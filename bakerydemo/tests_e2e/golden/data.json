@@ -1,0 +1,45 @@
+{
+ "by_type": {
+  "base.formpage": 1,
+  "base.gallerypage": 1,
+  "base.homepage": 1,
+  "base.standardpage": 1,
+  "blog.blogindexpage": 1,
+  "blog.blogpage": 6,
+  "breads.breadpage": 11,
+  "breads.breadsindexpage": 1,
+  "locations.locationpage": 6,
+  "locations.locationsindexpage": 1,
+  "wagtailcore.page": 1
+ },
+ "documents": 0,
+ "images": 37,
+ "local_migrations": {
+  "base": [
+   "0001_initial",
+   "0002_auto_20170329_0055",
+   "0003_auto_20170823_1127",
+   "0004_auto_20180522_1856",
+   "0005_formfield_clean_name",
+   "0006_char_field_remove_null"
+  ],
+  "blog": [
+   "0001_initial",
+   "0002_remove_blogindexpage_body",
+   "0003_auto_20170329_0055"
+  ],
+  "breads": [
+   "0001_initial",
+   "0002_remove_breadsindexpage_body",
+   "0003_auto_20170329_0055"
+  ],
+  "locations": [
+   "0001_initial",
+   "0002_remove_locationsindexpage_body",
+   "0003_auto_20170329_0055",
+   "0004_auto_20190912_1149"
+  ]
+ },
+ "pages_live": 31,
+ "pages_total": 31
+}

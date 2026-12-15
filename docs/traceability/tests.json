@@ -1,0 +1,224 @@
+{
+ "tests": [
+  {
+   "id": "T-HOME-001-FUNC-001",
+   "type": "FUNC",
+   "status": "active",
+   "covers": [
+    "F-HOME-001"
+   ],
+   "path": "bakerydemo/tests_e2e/test_pages.py"
+  },
+  {
+   "id": "T-PAGE-001-FUNC-001",
+   "type": "FUNC",
+   "status": "active",
+   "covers": [
+    "F-PAGE-001"
+   ],
+   "path": "bakerydemo/tests_e2e/test_pages.py"
+  },
+  {
+   "id": "T-PAGE-002-FUNC-001",
+   "type": "FUNC",
+   "status": "active",
+   "covers": [
+    "F-PAGE-002"
+   ],
+   "path": "bakerydemo/tests_e2e/test_pages.py"
+  },
+  {
+   "id": "T-PAGE-003-FUNC-001",
+   "type": "FUNC",
+   "status": "active",
+   "covers": [
+    "F-PAGE-003"
+   ],
+   "path": "bakerydemo/tests_e2e/test_pages.py"
+  },
+  {
+   "id": "T-PAGE-004-FUNC-001",
+   "type": "FUNC",
+   "status": "active",
+   "covers": [
+    "F-PAGE-004"
+   ],
+   "path": "bakerydemo/tests_e2e/test_pages.py"
+  },
+  {
+   "id": "T-PAGE-005-FUNC-001",
+   "type": "FUNC",
+   "status": "active",
+   "covers": [
+    "F-PAGE-005",
+    "F-HOME-001",
+    "F-BLOG-001",
+    "F-BREAD-001",
+    "F-LOC-001"
+   ],
+   "path": "bakerydemo/tests_e2e/test_pages.py"
+  },
+  {
+   "id": "T-PAGE-006-FUNC-001",
+   "type": "FUNC",
+   "status": "active",
+   "covers": [
+    "F-PAGE-006"
+   ],
+   "path": "bakerydemo/tests_e2e/test_pages.py"
+  },
+  {
+   "id": "T-FRONT-001-FUNC-001",
+   "type": "FUNC",
+   "status": "active",
+   "covers": [
+    "F-FRONT-001"
+   ],
+   "path": "bakerydemo/tests_e2e/test_pages.py"
+  },
+  {
+   "id": "T-BLOG-001-FUNC-001",
+   "type": "FUNC",
+   "status": "active",
+   "covers": [
+    "F-BLOG-001"
+   ],
+   "path": "bakerydemo/tests_e2e/test_content.py"
+  },
+  {
+   "id": "T-BLOG-002-FUNC-001",
+   "type": "FUNC",
+   "status": "active",
+   "covers": [
+    "F-BLOG-002"
+   ],
+   "path": "bakerydemo/tests_e2e/test_content.py"
+  },
+  {
+   "id": "T-BLOG-003-FUNC-001",
+   "type": "FUNC",
+   "status": "active",
+   "covers": [
+    "F-BLOG-003"
+   ],
+   "path": "bakerydemo/tests_e2e/test_content.py"
+  },
+  {
+   "id": "T-BREAD-001-FUNC-001",
+   "type": "FUNC",
+   "status": "active",
+   "covers": [
+    "F-BREAD-001"
+   ],
+   "path": "bakerydemo/tests_e2e/test_content.py"
+  },
+  {
+   "id": "T-BREAD-002-FUNC-001",
+   "type": "FUNC",
+   "status": "active",
+   "covers": [
+    "F-BREAD-002"
+   ],
+   "path": "bakerydemo/tests_e2e/test_content.py"
+  },
+  {
+   "id": "T-LOC-001-FUNC-001",
+   "type": "FUNC",
+   "status": "active",
+   "covers": [
+    "F-LOC-001"
+   ],
+   "path": "bakerydemo/tests_e2e/test_content.py"
+  },
+  {
+   "id": "T-LOC-002-FUNC-001",
+   "type": "FUNC",
+   "status": "active",
+   "covers": [
+    "F-LOC-002"
+   ],
+   "path": "bakerydemo/tests_e2e/test_content.py"
+  },
+  {
+   "id": "T-SEARCH-001-FUNC-001",
+   "type": "FUNC",
+   "status": "active",
+   "covers": [
+    "F-SEARCH-001"
+   ],
+   "path": "bakerydemo/tests_e2e/test_content.py"
+  },
+  {
+   "id": "T-API-001-INT-001",
+   "type": "INT",
+   "status": "active",
+   "covers": [
+    "F-API-001"
+   ],
+   "path": "bakerydemo/tests_e2e/test_api_admin_data.py"
+  },
+  {
+   "id": "T-API-002-INT-001",
+   "type": "INT",
+   "status": "active",
+   "covers": [
+    "F-API-002"
+   ],
+   "path": "bakerydemo/tests_e2e/test_api_admin_data.py"
+  },
+  {
+   "id": "T-API-003-INT-001",
+   "type": "INT",
+   "status": "active",
+   "covers": [
+    "F-API-003"
+   ],
+   "path": "bakerydemo/tests_e2e/test_api_admin_data.py"
+  },
+  {
+   "id": "T-ADMIN-001-FUNC-001",
+   "type": "FUNC",
+   "status": "active",
+   "covers": [
+    "F-ADMIN-001"
+   ],
+   "path": "bakerydemo/tests_e2e/test_api_admin_data.py"
+  },
+  {
+   "id": "T-ADMIN-002-FUNC-001",
+   "type": "FUNC",
+   "status": "active",
+   "covers": [
+    "F-ADMIN-002"
+   ],
+   "path": "bakerydemo/tests_e2e/test_api_admin_data.py"
+  },
+  {
+   "id": "T-ADMIN-002-FUNC-002",
+   "type": "FUNC",
+   "status": "active",
+   "covers": [
+    "F-ADMIN-002"
+   ],
+   "path": "bakerydemo/tests_e2e/test_api_admin_data.py"
+  },
+  {
+   "id": "T-DATA-001-REG-001",
+   "type": "REG",
+   "status": "active",
+   "covers": [
+    "F-DATA-001"
+   ],
+   "path": "bakerydemo/tests_e2e/test_api_admin_data.py"
+  },
+  {
+   "id": "T-DATA-002-REG-001",
+   "type": "REG",
+   "status": "active",
+   "covers": [
+    "F-DATA-002"
+   ],
+   "path": "bakerydemo/tests_e2e/test_api_admin_data.py"
+  }
+ ]
+}

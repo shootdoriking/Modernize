@@ -1,0 +1,284 @@
+{
+ "features": [
+  {
+   "id": "F-HOME-001",
+   "domain": "HOME",
+   "name": "홈 화면: 환영 문구와 대표 콘텐츠(빵·매장·블로그)가 보인다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/base/models.py",
+    "bakerydemo/templates/base/home_page.html",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/includes/",
+    "bakerydemo/templates/tags/",
+    "bakerydemo/base/templatetags/"
+   ],
+   "spec": "홈 화면: 환영 문구와 대표 콘텐츠(빵·매장·블로그)가 보인다"
+  },
+  {
+   "id": "F-PAGE-001",
+   "domain": "PAGE",
+   "name": "일반 페이지(About)가 열린다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/base/models.py",
+    "bakerydemo/templates/base/standard_page.html",
+    "bakerydemo/templates/blocks/"
+   ],
+   "spec": "일반 페이지(About)가 열린다"
+  },
+  {
+   "id": "F-PAGE-002",
+   "domain": "PAGE",
+   "name": "갤러리 페이지가 열리고 이미지가 보인다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/base/models.py",
+    "bakerydemo/templates/base/gallery_page.html",
+    "bakerydemo/templates/tags/gallery.html"
+   ],
+   "spec": "갤러리 페이지가 열리고 이미지가 보인다"
+  },
+  {
+   "id": "F-PAGE-003",
+   "domain": "PAGE",
+   "name": "연락처 폼 화면이 열리고 입력 필드가 보인다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/base/models.py",
+    "bakerydemo/templates/base/form_page.html"
+   ],
+   "spec": "연락처 폼 화면이 열리고 입력 필드가 보인다"
+  },
+  {
+   "id": "F-PAGE-004",
+   "domain": "PAGE",
+   "name": "연락처 폼을 제출하면 감사 화면·제출 기록·메일이 생기고, 잘못된 입력은 거부된다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/base/models.py",
+    "bakerydemo/templates/base/form_page.html",
+    "bakerydemo/templates/base/form_page_landing.html"
+   ],
+   "spec": "연락처 폼을 제출하면 감사 화면·제출 기록·메일이 생기고, 잘못된 입력은 거부된다"
+  },
+  {
+   "id": "F-PAGE-005",
+   "domain": "PAGE",
+   "name": "상단 메뉴가 주요 화면에서 같은 항목으로 보인다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/templates/tags/top_menu.html",
+    "bakerydemo/templates/tags/top_menu_children.html",
+    "bakerydemo/templates/includes/header.html"
+   ],
+   "spec": "상단 메뉴가 주요 화면에서 같은 항목으로 보인다"
+  },
+  {
+   "id": "F-PAGE-006",
+   "domain": "PAGE",
+   "name": "없는 주소는 404 화면이다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/templates/404.html",
+    "bakerydemo/urls.py"
+   ],
+   "spec": "없는 주소는 404 화면이다"
+  },
+  {
+   "id": "F-BLOG-001",
+   "domain": "BLOG",
+   "name": "블로그 목록이 최신 게시일 순으로 보인다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/blog/models.py",
+    "bakerydemo/templates/blog/blog_index_page.html"
+   ],
+   "spec": "블로그 목록이 최신 게시일 순으로 보인다"
+  },
+  {
+   "id": "F-BLOG-002",
+   "domain": "BLOG",
+   "name": "블로그 글 상세가 열린다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/blog/models.py",
+    "bakerydemo/templates/blog/blog_page.html"
+   ],
+   "spec": "블로그 글 상세가 열린다"
+  },
+  {
+   "id": "F-BLOG-003",
+   "domain": "BLOG",
+   "name": "태그별 글 모음이 열리고, 없는 태그는 블로그 목록으로 돌려보낸다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/blog/models.py",
+    "bakerydemo/templates/blog/blog_index_page.html"
+   ],
+   "spec": "태그별 글 모음이 열리고, 없는 태그는 블로그 목록으로 돌려보낸다"
+  },
+  {
+   "id": "F-BREAD-001",
+   "domain": "BREAD",
+   "name": "빵 목록이 12개씩 쪽 나뉘어 보이고, 잘못된 쪽 번호는 보정된다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/breads/models.py",
+    "bakerydemo/templates/breads/breads_index_page.html",
+    "bakerydemo/templates/includes/pagination.html"
+   ],
+   "spec": "빵 목록이 12개씩 쪽 나뉘어 보이고, 잘못된 쪽 번호는 보정된다"
+  },
+  {
+   "id": "F-BREAD-002",
+   "domain": "BREAD",
+   "name": "빵 상세가 열린다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/breads/models.py",
+    "bakerydemo/templates/breads/bread_page.html"
+   ],
+   "spec": "빵 상세가 열린다"
+  },
+  {
+   "id": "F-LOC-001",
+   "domain": "LOC",
+   "name": "매장 목록이 열린다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/locations/models.py",
+    "bakerydemo/templates/locations/locations_index_page.html"
+   ],
+   "spec": "매장 목록이 열린다"
+  },
+  {
+   "id": "F-LOC-002",
+   "domain": "LOC",
+   "name": "매장 상세가 열린다(영업 시간·지도 좌표)",
+   "status": "active",
+   "sources": [
+    "bakerydemo/locations/models.py",
+    "bakerydemo/templates/locations/location_page.html"
+   ],
+   "spec": "매장 상세가 열린다(영업 시간·지도 좌표)"
+  },
+  {
+   "id": "F-SEARCH-001",
+   "domain": "SEARCH",
+   "name": "검색어로 블로그·빵·매장을 찾고, 빈 검색어·잘못된 쪽·결과 없음을 처리한다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/search/",
+    "bakerydemo/templates/search/"
+   ],
+   "spec": "검색어로 블로그·빵·매장을 찾고, 빈 검색어·잘못된 쪽·결과 없음을 처리한다"
+  },
+  {
+   "id": "F-API-001",
+   "domain": "API",
+   "name": "페이지 API가 목록과 유형 필터 결과를 돌려준다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/api.py",
+    "bakerydemo/urls.py"
+   ],
+   "spec": "페이지 API가 목록과 유형 필터 결과를 돌려준다"
+  },
+  {
+   "id": "F-API-002",
+   "domain": "API",
+   "name": "이미지 API가 목록을 돌려준다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/api.py",
+    "bakerydemo/urls.py"
+   ],
+   "spec": "이미지 API가 목록을 돌려준다"
+  },
+  {
+   "id": "F-API-003",
+   "domain": "API",
+   "name": "문서 API가 목록을 돌려준다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/api.py",
+    "bakerydemo/urls.py"
+   ],
+   "spec": "문서 API가 목록을 돌려준다"
+  },
+  {
+   "id": "F-ADMIN-001",
+   "domain": "ADMIN",
+   "name": "관리자 로그인 화면이 열리고, 비로그인 접근은 로그인으로 보낸다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/urls.py",
+    "bakerydemo/base/wagtail_hooks.py"
+   ],
+   "spec": "관리자 로그인 화면이 열리고, 비로그인 접근은 로그인으로 보낸다"
+  },
+  {
+   "id": "F-ADMIN-002",
+   "domain": "ADMIN",
+   "name": "관리자가 로그인하면 대시보드·페이지 탐색·이미지 화면이 열리고, 틀린 비밀번호는 거부된다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/urls.py",
+    "bakerydemo/base/wagtail_hooks.py"
+   ],
+   "spec": "관리자가 로그인하면 대시보드·페이지 탐색·이미지 화면이 열리고, 틀린 비밀번호는 거부된다"
+  },
+  {
+   "id": "F-DATA-001",
+   "domain": "DATA",
+   "name": "예제 데이터의 페이지·이미지·문서 건수와 유형별 분포가 유지된다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/base/models.py",
+    "bakerydemo/blog/models.py",
+    "bakerydemo/breads/models.py",
+    "bakerydemo/locations/models.py",
+    "bakerydemo/base/fixtures/"
+   ],
+   "spec": "예제 데이터의 페이지·이미지·문서 건수와 유형별 분포가 유지된다"
+  },
+  {
+   "id": "F-DATA-002",
+   "domain": "DATA",
+   "name": "이 프로젝트 앱의 마이그레이션 이력이 유지된다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/base/migrations/",
+    "bakerydemo/blog/migrations/",
+    "bakerydemo/breads/migrations/",
+    "bakerydemo/locations/migrations/"
+   ],
+   "spec": "이 프로젝트 앱의 마이그레이션 이력이 유지된다"
+  },
+  {
+   "id": "F-FRONT-001",
+   "domain": "FRONT",
+   "name": "모바일 메뉴(≡) 접기 버튼이 메뉴를 가리키고 접기 스크립트가 실린다",
+   "status": "active",
+   "sources": [
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/static/js/"
+   ],
+   "spec": "모바일 메뉴(≡) 접기 버튼이 메뉴를 가리키고 접기 스크립트가 실린다"
+  },
+  {
+   "id": "F-ENV-001",
+   "domain": "ENV",
+   "name": "Wagtail 8.1 · Django 6 · Python 3.12 로 돈다(완료 조건 1)",
+   "status": "planned",
+   "sources": [
+    "requirements/",
+    "bakerydemo/settings/"
+   ],
+   "spec": "Wagtail 8.1 · Django 6 · Python 3.12 로 돈다(완료 조건 1)"
+  }
+ ]
+}
