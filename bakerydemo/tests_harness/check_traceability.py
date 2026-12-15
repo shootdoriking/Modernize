@@ -62,7 +62,7 @@ def committed_ids(relname):
     """HEAD에 커밋된 레지스트리의 ID 목록(없으면 None). 삭제 후 재사용 검사용."""
     try:
         out = subprocess.run(['git', 'show', 'HEAD:docs/traceability/' + relname], cwd=REPO,
-                             capture_output=True, text=True, timeout=20)
+                             capture_output=True, text=True, encoding='utf-8', timeout=20)
         if out.returncode != 0:
             return None
         return json.loads(out.stdout)

@@ -3,7 +3,7 @@
 사용: 원본 서버를 띄워 둔 상태에서 저장소 루트에서
     .\\.venv\\Scripts\\python.exe -m bakerydemo.tests_harness.record_golden [--base http://127.0.0.1:8040]
 
-- 읽기 전용: GET만 보낸다(DB에 쓰지 않는다). 폼 POST는 기록하지 않는다.
+- GET만 보낸다. 폼 POST는 기록하지 않는다. 단 `/search/?q=…` GET은 앱이 검색 기록을 DB에 쓴다(작업본 DB에 흔적이 남는다).
 - 이미 기록된 기준값은 --force 없이는 덮어쓰지 않는다. 목표 판에서 값이 안 맞는다고 다시 기록하지 않는다.
 - 표준 라이브러리만 쓴다.
 """

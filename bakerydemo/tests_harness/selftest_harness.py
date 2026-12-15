@@ -109,6 +109,12 @@ def main():
     ok = any(e.startswith('[재사용]') and 'F-HOME-777' in e for e in errs)
     bad += not ok
     print('%s %-10s %s' % ('잡힘' if ok else '놓침', '재사용', '커밋된 ID 를 retired 처리 없이 삭제'))
+    # 실제 committed_ids 가 한글 JSON 을 읽어 오는지(인코딩 오류로 조용히 None 이 되면 5번 검사가 꺼진다)
+    in_git = os.path.isdir(os.path.join(ct.REPO, '.git'))
+    got = ct.committed_ids('features.json')
+    ok = (got is not None) if in_git else True
+    bad += not ok
+    print('%s %-10s %s' % ('통과' if ok else '실패', '재사용', 'HEAD 의 레지스트리를 실제로 읽는다(git 저장소일 때)'))
     # 정상 사본은 통과해야 한다
     ok = run(lambda d: None) == []
     bad += not ok
